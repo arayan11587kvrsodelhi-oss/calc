@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scientific Calculator</title>
+  <link rel="stylesheet" href="calc.css">
+</head>
+<body>
+  <div class="calculator" id="calculator">
+    <div class="header">
+      <span class="title">Scientific Calculator</span>
+      <div class="mode-toggle">
+        <button type="button" id="degRadToggle" class="mode-btn" data-mode="DEG">DEG</button>
+      </div>
+    </div>
+
+    <div class="display-wrap">
+      <div class="expression" id="expression"></div>
+      <input type="text" id="display" class="display" value="0" readonly autocomplete="off">
+    </div>
+
+    <div id="buttons" class="buttons"></div>
+
+    <div class="footer">
+      <span id="serverStatus"></span>
+      <span class="version">v1.0.0</span>
+    </div>
+  </div>
+
+  <script src="calc.js"></script>
+</body>
+</html>
